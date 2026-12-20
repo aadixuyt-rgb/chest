@@ -13,7 +13,6 @@
     "issues": "https://www.wimods.net/chestesp/modmenu-issues/"
   },
   "license": "GPL-3.0-or-later",
-  "icon": "assets/chestesp/icon.png",
   "environment": "client",
   "entrypoints": {
     "main": [

@@ -46,6 +46,7 @@ public final class ChestEspMod
 		
 		configHolder = AutoConfig.register(ChestEspConfig.class,
 			GsonConfigSerializer::new);
+		enabled = configHolder.get().enable;
 		
 		groups = new ChestEspGroupManager(configHolder);
 		

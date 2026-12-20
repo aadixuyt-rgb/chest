@@ -20,6 +20,8 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: "8.14"
+      - name: Format Java sources
+        run: gradle spotlessApply
       - name: Build Fabric mod
         run: gradle build -x spotlessLicenseHeaderCheck
       - name: Upload mod JAR

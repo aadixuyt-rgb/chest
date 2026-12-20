@@ -54,9 +54,8 @@ public final class ChestEspMod
 				InputUtil.UNKNOWN_KEY.getCode(), "ChestESP"));
 		
 		ClientTickEvents.END_CLIENT_TICK.register(client -> {
-			boolean enabled = configHolder.get().enable;
 			while(toggleKey.wasPressed())
-				setEnabled(!enabled);
+				setEnabled(!configHolder.get().enable);
 		});
 		
 		plausible = new PlausibleAnalytics(configHolder, groups, toggleKey);
@@ -71,6 +70,10 @@ public final class ChestEspMod
 		LOGGER.info("{} ChestESP.", enabled ? "Enabling" : "Disabling");
 		
 		this.enabled = enabled;
+
+		if(MC.player != null)
+			MC.player.sendMessage(
+				Text.literal(enabled ? "CHEST ESP ON" : "CHEST ESP OFF"), true);
 		
 		if(!enabled)
 			groups.allGroups.forEach(ChestEspGroup::clear);

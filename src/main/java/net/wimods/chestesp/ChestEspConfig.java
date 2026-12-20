@@ -28,78 +28,91 @@ public final class ChestEspConfig implements ConfigData
 	@ConfigEntry.Gui.Tooltip
 	public int chest_color = 0x00FF00;
 	
+	@ConfigEntry.Gui.Excluded
 	public boolean include_trap_chests = true;
 	
 	@ConfigEntry.ColorPicker
 	@ConfigEntry.Gui.Tooltip
 	public int trap_chest_color = 0xFF8000;
 	
+	@ConfigEntry.Gui.Excluded
 	public boolean include_ender_chests = true;
 	
 	@ConfigEntry.ColorPicker
 	@ConfigEntry.Gui.Tooltip
 	public int ender_chest_color = 0x00FFFF;
 	
+	@ConfigEntry.Gui.Excluded
 	public boolean include_chest_carts = true;
 	
 	@ConfigEntry.ColorPicker
 	@ConfigEntry.Gui.Tooltip
 	public int chest_cart_color = 0xFFFF00;
 	
+	@ConfigEntry.Gui.Excluded
 	public boolean include_chest_boats = true;
 	
 	@ConfigEntry.ColorPicker
 	@ConfigEntry.Gui.Tooltip
 	public int chest_boat_color = 0xFFFF00;
 	
+	@ConfigEntry.Gui.Excluded
 	public boolean include_barrels = true;
 	
 	@ConfigEntry.ColorPicker
 	@ConfigEntry.Gui.Tooltip
 	public int barrel_color = 0x00FF00;
 	
+	@ConfigEntry.Gui.Excluded
 	public boolean include_pots = false;
 	
 	@ConfigEntry.ColorPicker
 	@ConfigEntry.Gui.Tooltip
 	public int pot_color = 0x00FF00;
 	
+	@ConfigEntry.Gui.Excluded
 	public boolean include_shulker_boxes = true;
 	
 	@ConfigEntry.ColorPicker
 	@ConfigEntry.Gui.Tooltip
 	public int shulker_box_color = 0xFF00FF;
 	
+	@ConfigEntry.Gui.Excluded
 	public boolean include_hoppers = false;
 	
 	@ConfigEntry.ColorPicker
 	@ConfigEntry.Gui.Tooltip
 	public int hopper_color = 0xFFFFFF;
 	
+	@ConfigEntry.Gui.Excluded
 	public boolean include_hopper_carts = false;
 	
 	@ConfigEntry.ColorPicker
 	@ConfigEntry.Gui.Tooltip
 	public int hopper_cart_color = 0xFFFF00;
 	
+	@ConfigEntry.Gui.Excluded
 	public boolean include_droppers = false;
 	
 	@ConfigEntry.ColorPicker
 	@ConfigEntry.Gui.Tooltip
 	public int dropper_color = 0xFFFFFF;
 	
+	@ConfigEntry.Gui.Excluded
 	public boolean include_dispensers = false;
 	
 	@ConfigEntry.ColorPicker
 	@ConfigEntry.Gui.Tooltip
 	public int dispenser_color = 0xFF8000;
 	
+	@ConfigEntry.Gui.Excluded
 	public boolean include_crafters = false;
 	
 	@ConfigEntry.ColorPicker
 	@ConfigEntry.Gui.Tooltip
 	public int crafter_color = 0xFFFFFF;
 	
+	@ConfigEntry.Gui.Excluded
 	public boolean include_furnaces = false;
 	
 	@ConfigEntry.ColorPicker

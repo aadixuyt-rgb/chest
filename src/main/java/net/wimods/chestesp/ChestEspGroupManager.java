@@ -8,7 +8,6 @@
 package net.wimods.chestesp;
 
 import java.util.List;
-import java.util.stream.Stream;
 
 import me.shedaniel.autoconfig.ConfigHolder;
 import net.wimods.chestesp.groups.*;
@@ -51,13 +50,9 @@ public final class ChestEspGroupManager
 		crafters = new CraftersGroup(ch);
 		furnaces = new FurnacesGroup(ch);
 		
-		blockGroups = List.of(normalChests, trapChests, enderChests, barrels,
-			pots, shulkerBoxes, hoppers, droppers, dispensers, crafters,
-			furnaces);
-		
-		entityGroups = List.of(chestCarts, chestBoats, hopperCarts);
-		
-		allGroups =
-			Stream.concat(blockGroups.stream(), entityGroups.stream()).toList();
+		// Only ordinary chests are included in this custom build.
+		blockGroups = List.of(normalChests);
+		entityGroups = List.of();
+		allGroups = List.of(normalChests);
 	}
 }

@@ -50,9 +50,9 @@ public final class ChestEspGroupManager
 		crafters = new CraftersGroup(ch);
 		furnaces = new FurnacesGroup(ch);
 		
-		// Only ordinary chests are included in this custom build.
-		blockGroups = List.of(normalChests);
+		// Show ordinary chests and Ender Chests only.
+		blockGroups = List.of(normalChests, enderChests);
 		entityGroups = List.of();
-		allGroups = List.of(normalChests);
+		allGroups = List.of(normalChests, enderChests);
 	}
 }

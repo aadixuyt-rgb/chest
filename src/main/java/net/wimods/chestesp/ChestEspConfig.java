@@ -40,7 +40,7 @@ public final class ChestEspConfig implements ConfigData
 	
 	@ConfigEntry.ColorPicker
 	@ConfigEntry.Gui.Tooltip
-	public int ender_chest_color = 0x00FFFF;
+	public int ender_chest_color = 0x00FF00;
 	
 	@ConfigEntry.Gui.Excluded
 	public boolean include_chest_carts = true;

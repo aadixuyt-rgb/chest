@@ -50,9 +50,9 @@ public final class ChestEspGroupManager
 		crafters = new CraftersGroup(ch);
 		furnaces = new FurnacesGroup(ch);
 		
-		// Show ordinary chests and Ender Chests only.
-		blockGroups = List.of(normalChests, enderChests);
+		// Show ordinary chests, trapped chests, Ender Chests and barrels only.
+		blockGroups = List.of(normalChests, trapChests, enderChests, barrels);
 		entityGroups = List.of();
-		allGroups = List.of(normalChests, enderChests);
+		allGroups = List.of(normalChests, trapChests, enderChests, barrels);
 	}
 }

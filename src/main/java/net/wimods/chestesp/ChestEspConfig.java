@@ -33,7 +33,7 @@ public final class ChestEspConfig implements ConfigData
 	
 	@ConfigEntry.ColorPicker
 	@ConfigEntry.Gui.Tooltip
-	public int trap_chest_color = 0xFF8000;
+	public int trap_chest_color = 0x00FF00;
 	
 	@ConfigEntry.Gui.Excluded
 	public boolean include_ender_chests = true;

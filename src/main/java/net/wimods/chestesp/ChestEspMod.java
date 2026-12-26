@@ -71,7 +71,7 @@ public final class ChestEspMod
 		LOGGER.info("{} ChestESP.", enabled ? "Enabling" : "Disabling");
 		
 		this.enabled = enabled;
-
+		
 		if(MC.player != null)
 			MC.player.sendMessage(
 				Text.literal(enabled ? "CHEST ESP ON" : "CHEST ESP OFF"), true);
